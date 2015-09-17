@@ -3,7 +3,7 @@
 ##### General
 * Xcode 7 is now required for building JLRoutes
 * Minimum iOS deployment target is now set to iOS 7
-* All APIs now make use of nullability annotations and generics (where applicable).
+* All APIs now make use of nullability annotations and generics (where applicable)
 * Updated unit testing bundle to no longer use deprecated technology
 
 ##### API-breaking changes
