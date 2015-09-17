@@ -10,7 +10,5 @@
 * `+[JLRoutes globalRoutes]` has been renamed to `+[JLRoutes defaultRoutes]`
 * The constants used as the keys in the handler block parameter dictionary have been renamed to remove the `k`. For example, `kJLRoutePatternKey` is now `JLRoutePatternKey`.
 * The class method variants of the routing methods are gone. All routing are instance methods. The expected way to use them is now through the `+[JLRoutes defaultRoutes]` singleton.
-   - For example, `+[JLRoutes addRoute:handler]`
-   - is now:
-   - `+[[JLRoutes defaultRoutes] addRoute:handler:]`
+   - For example, `+[JLRoutes addRoute:handler]` is now `+[[JLRoutes defaultRoutes] addRoute:handler:]`
    - This is to reduce the confusion of every method being duplicated twice. The theoretical convenience of not having to use defaultRoutes does not outweigh the burden of duplicating everything.
