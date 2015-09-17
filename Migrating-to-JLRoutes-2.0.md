@@ -7,7 +7,7 @@
 * Updated unit testing bundle to no longer use deprecated technology
 
 ##### API-breaking changes
-* '+[JLRoutes globalRoutes]` has been renamed to `+[JLRoutes defaultRoutes]`
+* `+[JLRoutes globalRoutes]` has been renamed to `+[JLRoutes defaultRoutes]`
 * The JLRoute constants used as the keys in the handler block parameter dictionary have been changed to no longer have a `k` at the start of them. For example, `kJLRoutePatternKey` is now `JLRoutePatternKey`.
 * The class method variants of the routing methods are gone. All routing are instance methods. The expected way to use them is now through the `+[JLRoutes defaultRoutes]` singleton.
    - For example, `+[JLRoutes addRoute:handler]`
