@@ -3,8 +3,6 @@
 ##### General
 * Xcode 7 is now required for building JLRoutes
 * Minimum runtime requirements are now iOS 7 and OS X 10.9
-* All APIs now make use of nullability annotations and generics (where applicable)
-* Updated unit testing bundle to no longer use deprecated technology
 
 ##### API-breaking changes
 * `+[JLRoutes globalRoutes]` has been renamed to `+[JLRoutes defaultRoutes]`
